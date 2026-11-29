@@ -19,6 +19,9 @@ Used Seaborn, Matplotlib and pandas to visualize used-car data across data analy
 - Interpretation of evaluation metrics
 - Clear identification of the evaluation metric
 
+Features used: age, mileage, cylinders, manufacturer, condition, fuel, title status, transmission, drive, type, paint color and state.
+Validation: The data was split 80% for training and 20% for testing. Each model's settings were tuned with 5-fold cross-validated grid search on the training data only. The test set was held out from all tuning and used only for final evaluation.
+
 ## Findings
 ## The Question and the Data
 
