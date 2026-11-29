@@ -37,7 +37,7 @@ I started from **426,880** used-car listings from Craigslist across the US. Afte
 
 More than a third of all listings were the same car posted again, often in several cities. Removing them keeps any one seller from skewing the results.
 
-Findings for each model are documented in the notebook.
+Additional findings for each model are documented in the notebook.
 
 ## Next Steps
 
