@@ -2,7 +2,7 @@
 ## Overview - What Drives the Price of a Car?
 Assignment Notebook https://github.com/johnsta123/coupon-analysis/blob/main/prompt.ipynb
 
-The goal is to understand what factors make a car more or less expensive. The analysis will provide a clear recommendations to the client—a used car dealership—as to what consumers value in a used car. The standard process in the industry for data projects called CRISP-DM is utilized.
+The goal is to understand which factors make a car more or less expensive. The analysis will give the client, a used-car dealership, clear recommendations on what consumers value in a used car. The project follows CRISP-DM, the industry-standard process for data projects.
 
 ## Dataset
 A dataset from Kaggle vehicles csv file is used for this analysis.
