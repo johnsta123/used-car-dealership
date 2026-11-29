@@ -1,6 +1,6 @@
 # used-car-dealership
 ## Overview - What Drives the Price of a Car?
-Assignment Notebook https://github.com/johnsta123/coupon-analysis/blob/main/prompt.ipynb
+Assignment Notebook https://github.com/johnsta123/used-car-dealership/blob/main/prompt_II.ipynb
 
 The goal is to understand which factors make a car more or less expensive. The analysis will give the client, a used-car dealership, clear recommendations on what consumers value in a used car. The project follows CRISP-DM, the industry-standard process for data projects.
 
