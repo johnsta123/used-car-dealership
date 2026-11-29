@@ -52,5 +52,5 @@ The evaluation found two data problems that hurt accuracy:
 
 This puts the work in the dealers' hands: a simple form or web app where staff enter a car's age, mileage, make, drivetrain, condition and so on, and get back:
 
-- **A suggested list price**, from the gradient boosting model.
+- **A suggested list price**, from the Regression/gradient boosting model.
 - **The reasons behind it**, e.g. "4WD +32%, 120k miles −15%," from the Ridge model or SHAP values.
