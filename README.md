@@ -10,6 +10,15 @@ A dataset from Kaggle vehicles csv file is used for this analysis.
 ### Visualization 
 Used Seaborn, Matplotlib and pandas to visualize used-car data across data analysis, data preparation and regression modeling.
 
+### Modeling Techniques Used
+
+- Multiple regression models
+- Cross-validation of models
+- Hyperparameter tuning with grid search
+- Interpretation of model coefficients
+- Interpretation of evaluation metrics
+- Clear identification of the evaluation metric
+
 ## Findings
 ## The Question and the Data
 
