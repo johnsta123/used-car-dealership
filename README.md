@@ -15,7 +15,7 @@ Used Seaborn, Matplotlib and pandas to visualize used-car data across data analy
 
 The question was simple: **which features of a used car raise or lower its price, and by how much?** The answers are meant to guide what to buy for the lot and how to price it.
 
-We started from **426,880** used-car listings from Craigslist across the US. After cleaning, **207,511** remained:
+I started from **426,880** used-car listings from Craigslist across the US. After cleaning, **207,511** remained:
 
 | Step | Listings removed | Remaining |
 |:---|---:|---:|
